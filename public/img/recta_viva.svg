@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" role="img" aria-label="Una recta sobre el plano cartesiano y el paisaje de Planeta Rica">
+<rect width="300" height="260" rx="22" fill="#ffffff" opacity=".96"/>
+<circle cx="258" cy="200" r="0" fill="none"/><circle cx="62" cy="48" r="20" fill="#ffff00"/>
+<path d="M0 205 q70 -30 150 -6 t150 -10 V238 q0 22 -22 22 H22 q-22 0 -22 -22z" fill="#92d050"/>
+<g fill="#1d5842"><path d="M48 200 q4 -50 8 -80 h4 q-2 40 -6 80z" fill="#7a5a35"/><path d="M58 122 q-30 -6 -42 14 q22 -14 42 -12z"/><path d="M58 122 q30 -8 44 12 q-24 -12 -44 -10z"/><path d="M58 122 q-14 -24 -38 -24 q22 6 36 26z"/><path d="M58 122 q20 -26 42 -22 q-24 4 -40 24z"/></g>
+<g stroke="#d7e3cf"><path d="M40 20v220M80 20v220M120 20v220M160 20v220M200 20v220M240 20v220M20 60h260M20 100h260M20 140h260M20 180h260"/></g>
+<path d="M20 180h260M120 20v220" stroke="#123a2b" stroke-width="3"/>
+<path d="M40 228 L270 30" stroke="#1d5842" stroke-width="7" stroke-linecap="round"/>
+<path d="M120 159 h40 v-34" stroke="#c9a227" stroke-width="5" fill="none"/>
+<circle cx="120" cy="159" r="8" fill="#c62828" stroke="#fff" stroke-width="3"/><circle cx="160" cy="125" r="8" fill="#0d47a1" stroke="#fff" stroke-width="3"/>
+<text x="150" y="252" font-family="Arial" font-weight="bold" font-size="18" fill="#123a2b" text-anchor="middle">f(x) = mx + b</text>
+</svg>

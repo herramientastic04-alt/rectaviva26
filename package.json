@@ -1,0 +1,16 @@
+{
+  "name": "aula-recta-viva",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aula virtual Recta Viva para la enseñanza de la función lineal, Institución Educativa Palmasoriana",
+  "scripts": {
+    "semilla": "node scripts/generar_semilla.mjs",
+    "pdfs": "python3 scripts/generar_pdfs.py"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12",
+    "@netlify/database": "^2.0.4",
+    "@netlify/functions": "^6.1.2"
+  }
+}

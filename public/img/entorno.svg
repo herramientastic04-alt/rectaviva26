@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Situaciones del entorno con variables">
+<rect width="640" height="400" fill="#f3f8ec"/>
+<g font-family="Arial" text-anchor="middle">
+<g transform="translate(90 120)"><rect x="-70" y="-90" width="140" height="210" rx="16" fill="#ffffff" stroke="#d7e3cf" stroke-width="3"/>
+<path d="M-25 -55 h50 l10 25 v90 q0 10 -10 10 h-50 q-10 0 -10 -10 v-90z" fill="#e8f1ff" stroke="#0d47a1" stroke-width="3"/><rect x="-18" y="-70" width="36" height="16" fill="#0d47a1"/><rect x="-35" y="-5" width="70" height="35" fill="#ffffff" stroke="#0d47a1"/><text y="18" font-size="13" font-weight="bold" fill="#0d47a1">LECHE</text>
+<text y="95" font-size="15" font-weight="bold" fill="#1d5842">Litros y precio</text></g>
+<g transform="translate(250 120)"><rect x="-70" y="-90" width="140" height="210" rx="16" fill="#ffffff" stroke="#d7e3cf" stroke-width="3"/>
+<circle cy="-10" r="48" fill="#ffffff" stroke="#1d5842" stroke-width="6"/><path d="M0 -10 v-34 M0 -10 l24 14" stroke="#1d5842" stroke-width="5" stroke-linecap="round"/><circle cy="-10" r="5" fill="#c62828"/>
+<text y="95" font-size="15" font-weight="bold" fill="#1d5842">Horas y jornal</text></g>
+<g transform="translate(410 120)"><rect x="-70" y="-90" width="140" height="210" rx="16" fill="#ffffff" stroke="#d7e3cf" stroke-width="3"/>
+<rect x="-40" y="-60" width="80" height="100" rx="4" fill="#fffde7" stroke="#c9a227" stroke-width="3"/><path d="M-28 -40 h56 M-28 -25 h56 M-28 -10 h40 M-28 10 h56" stroke="#999" stroke-width="3"/><text y="32" font-size="14" font-weight="bold" fill="#c62828">$</text>
+<text y="95" font-size="15" font-weight="bold" fill="#1d5842">Consumo y recibo</text></g>
+<g transform="translate(560 120)"><rect x="-62" y="-90" width="124" height="210" rx="16" fill="#ffffff" stroke="#d7e3cf" stroke-width="3"/>
+<path d="M-45 30 v-40 l45 -35 l45 35 v40z" fill="#f4e3c1" stroke="#7a5a35" stroke-width="3"/><path d="M-50 -10 l50 -40 l50 40" stroke="#c0563a" stroke-width="8" fill="none"/><rect x="-10" y="5" width="20" height="25" fill="#7a5a35"/><path d="M-55 40 h110" stroke="#92d050" stroke-width="10"/>
+<text y="95" font-size="15" font-weight="bold" fill="#1d5842">Días en la finca</text></g>
+<text x="320" y="300" font-size="22" font-weight="bold" fill="#123a2b">Una variable depende de la otra</text>
+<text x="320" y="335" font-size="17" fill="#55665c">Variable independiente (x)  →  Variable dependiente (y)</text>
+</g>
+<rect y="370" width="640" height="30" fill="#92d050"/><rect y="390" width="640" height="10" fill="#ffff00"/>
+</svg>

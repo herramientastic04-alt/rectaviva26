@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Recibo modelo de agua con cargo fijo y consumo">
+<rect width="640" height="400" fill="#e3f0fb"/>
+<g transform="translate(150 22)"><rect width="340" height="356" rx="10" fill="#ffffff" stroke="#0d47a1" stroke-width="3"/>
+<rect width="340" height="62" rx="10" fill="#0d47a1"/><rect y="50" width="340" height="12" fill="#0d47a1"/>
+<path d="M30 18 q12 16 0 30 q-12 -14 0 -30z" fill="#8fd3ff"/>
+<g font-family="Arial"><text x="55" y="32" font-size="17" font-weight="bold" fill="#ffffff">AGUAS DEL SABANAL</text><text x="55" y="50" font-size="12" fill="#cfe6ff">Recibo modelo para la clase, datos ficticios</text>
+<text x="20" y="95" font-size="14" fill="#333">Usuario: Familia del estudiante</text><text x="20" y="117" font-size="14" fill="#333">Barrio: Palmasoriana, Planeta Rica</text>
+<path d="M20 132 h300" stroke="#ccc"/>
+<text x="20" y="160" font-size="15" fill="#333">Cargo fijo mensual</text><text x="320" y="160" font-size="15" font-weight="bold" fill="#333" text-anchor="end">$12.500</text>
+<text x="20" y="188" font-size="15" fill="#333">Valor por metro cúbico</text><text x="320" y="188" font-size="15" font-weight="bold" fill="#333" text-anchor="end">$3.200</text>
+<text x="20" y="216" font-size="15" fill="#333">Consumo del mes</text><text x="320" y="216" font-size="15" font-weight="bold" fill="#333" text-anchor="end">15 m³</text>
+<text x="20" y="244" font-size="15" fill="#333">Consumo: 15 × $3.200</text><text x="320" y="244" font-size="15" font-weight="bold" fill="#333" text-anchor="end">$48.000</text>
+<path d="M20 262 h300" stroke="#0d47a1" stroke-width="2"/>
+<text x="20" y="292" font-size="18" font-weight="bold" fill="#0d47a1">TOTAL A PAGAR</text><text x="320" y="292" font-size="20" font-weight="bold" fill="#c62828" text-anchor="end">$60.500</text>
+<rect x="20" y="308" width="300" height="34" rx="8" fill="#fff8d6"/><text x="170" y="331" font-size="15" font-weight="bold" fill="#5d4a00" text-anchor="middle">y = 3.200x + 12.500</text></g></g>
+</svg>

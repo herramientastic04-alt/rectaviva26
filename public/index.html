@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recta Viva | Institución Educativa Palmasoriana</title>
+  <meta name="description" content="Aula virtual Recta Viva para aprender la función lineal en el grado noveno de la Institución Educativa Palmasoriana, Planeta Rica, Córdoba.">
+  <meta name="theme-color" content="#1d5842">
+  <link rel="icon" type="image/png" href="/img/favicon.png">
+  <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera__contenido">
+      <a class="marca" href="#/inicio" aria-label="Ir al inicio">
+        <img src="/img/escudo.png" alt="Escudo de la Institución Educativa Palmasoriana" width="52" height="52">
+        <span class="marca__texto">
+          <strong>Recta Viva</strong>
+          <small>I.E. Palmasoriana, Planeta Rica</small>
+        </span>
+      </a>
+      <nav class="menu" id="menu" hidden>
+        <a href="#/inicio" data-ruta="inicio">Inicio</a>
+        <a href="#/docente" data-ruta="docente" id="enlaceDocente" hidden>Panel docente</a>
+        <button class="campana" id="botonCampana" type="button" aria-label="Notificaciones">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg>
+          <span class="campana__cuenta" id="cuentaNotificaciones" hidden>0</span>
+        </button>
+        <a href="#/perfil" data-ruta="perfil" class="menu__perfil" id="enlacePerfil">Mi perfil</a>
+      </nav>
+    </div>
+    <div class="franja" aria-hidden="true"><span></span><span></span><span></span></div>
+  </header>
+
+  <div class="aviso-demo" id="avisoDemo" hidden>
+    Modo demostración: el aula funciona sin servidor y guarda los datos solo en este navegador. Al publicar en Netlify se activan la base de datos y los correos.
+  </div>
+
+  <aside class="panel-notificaciones" id="panelNotificaciones" hidden aria-label="Notificaciones">
+    <div class="panel-notificaciones__cabeza">
+      <strong>Notificaciones</strong>
+      <button type="button" class="boton boton--texto" id="cerrarNotificaciones">Cerrar</button>
+    </div>
+    <ul id="listaNotificaciones"></ul>
+  </aside>
+
+  <main id="app" class="contenido" tabindex="-1">
+    <div class="cargando">Cargando el aula virtual…</div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <footer class="pie">
+    <p><strong>Renacimos fortaleciendo un nuevo proceso educativo.</strong></p>
+    <p>Institución Educativa Palmasoriana, Planeta Rica, Córdoba. Fortaleza, Investigación y Progreso.</p>
+  </footer>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
